@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "is_relevant": true,
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
+    "leaderboard": "A_VENTURE",
+    "core_mechanism": "Geopolitical friction and export controls create extreme supply chain vulnerabilities for advanced semiconductors, accelerating localized fabrication demand and alternative supply chain architectures.",
+    "demand_horizon": "CURRENT",
+    "bottleneck_type": "TRUE_SUPPLY",
+    "gap_type": "MONETISABLE",
+    "foreign_failure_mode": "NOT_APPLICABLE",
+    "start_now_wedge": "Specialized consulting or compliance tooling for semiconductor supply chain diversification outside high-risk zones.",
+    "scale_engine": "Regulatory capture and deep enterprise integration with hardware manufacturers seeking geopolitical risk hedging.",
+    "single_biggest_threat": "Sudden shifts in trade policy or direct military conflict dismantling global semiconductor logistics.",
+    "delivery_subsidy_model": "None",
+    "gate_a_verdict": "PASS",
+    "gate_a_note": "Driven by hard geopolitical and physical infrastructure realities, not software unit economics.",
+    "gate_b_note": "Monetisable at enterprise scale given the massive capital expenditures tied to chip fabrication.",
+    "gate_c_note": "Highly resilient against near-free AI commoditisation because the moat is anchored in physical manufacturing and geopolitics.",
+    "has_non_digital_moat": true,
+    "compounding_pricing": 9.0,
+    "scarcity_whitespace": 8.0,
+    "ai_execution_moat": 5.0,
+    "india_arbitrage": 6.0,
+    "urgency_frugal_fit": 4.0,
+    "shock_resilience": 7.0,
+    "founder_accessibility": 3.0,
+    "total_score": 62.5,
+    "evidence_urls": [
+      "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    ],
+    "updated_at": "2026-12-28T20:16:44.818460+00:00"
+  }
+]
