@@ -12,7 +12,7 @@ from google.genai import types
 from pydantic import BaseModel, Field
 
 # --- Free-Tier Config & Quotas ---
-MODEL = "gemini-2.5-flash"
+MODEL = "gemini-3.5-flash-lite"
 MAX_NEW_SIGNALS_PER_RUN = 4  # Keeps you comfortably inside free RPM/RPD limits
 DATA_DIR = Path("data")
 CATALOGUE_FILE = DATA_DIR / "catalogue.json"
