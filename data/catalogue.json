@@ -29,5 +29,36 @@
       "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
     ],
     "updated_at": "2026-12-28T20:16:44.818460+00:00"
+  },
+  {
+    "is_relevant": true,
+    "title": "Megaspeed criminal charges in Singapore over illicit Nvidia server transfers",
+    "leaderboard": "A_VENTURE",
+    "core_mechanism": "Arbitrage and illicit rerouting of restricted dual-use high-performance compute hardware across international borders to bypass export controls.",
+    "demand_horizon": "CURRENT",
+    "bottleneck_type": "TRUE_SUPPLY",
+    "gap_type": "MONETISABLE",
+    "foreign_failure_mode": "GTM_UNIT_ECONOMICS",
+    "start_now_wedge": "Compliance audit and verifiable chain-of-custody tracking for secondary cloud infrastructure and hardware deployment.",
+    "scale_engine": "Regulatory tech platforms providing immutable provenance guarantees for localized AI compute clusters.",
+    "single_biggest_threat": "Rapid tightening of global export control enforcement and unilateral secondary sanctions by Western powers.",
+    "delivery_subsidy_model": "None",
+    "gate_a_verdict": "FAIL",
+    "gate_a_note": "The underlying foreign/gray-market model fails due to legal and regulatory friction rather than pure product-market fit issues.",
+    "gate_b_note": "High-value enterprise/sovereign gaps with strict compliance needs, completely separate from frugal public-good subsidies.",
+    "gate_c_note": "Vulnerable to sudden geopolitical shifts and regulatory crackdowns, lacking a sustainable long-term moat unless tied to domestic sovereignty.",
+    "has_non_digital_moat": false,
+    "compounding_pricing": 6.0,
+    "scarcity_whitespace": 8.0,
+    "ai_execution_moat": 3.0,
+    "india_arbitrage": 7.0,
+    "urgency_frugal_fit": 4.0,
+    "shock_resilience": 3.0,
+    "founder_accessibility": 5.0,
+    "total_score": 53.0,
+    "evidence_urls": [
+      "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+    ],
+    "updated_at": "2026-12-29T04:33:45.646158+00:00"
   }
 ]
